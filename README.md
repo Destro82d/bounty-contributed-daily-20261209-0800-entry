@@ -1,0 +1,49 @@
+# bounty-contributed-daily-20261209-0800-entry
+
+[![Bounty](https://make.fun/badge/bounty-contributed-daily-20261209-0800.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800)
+[![Rank](https://make.fun/badge/bounty-contributed-daily-20261209-0800/Destro82d/bounty-contributed-daily-20261209-0800-entry/rank.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800)
+[![Reward](https://make.fun/badge/bounty-contributed-daily-20261209-0800/Destro82d/bounty-contributed-daily-20261209-0800-entry/reward.svg)](https://make.fun/bounty/bounty-contributed-daily-20261209-0800)
+
+My entry in the make.fun house competition
+[bounty-contributed-daily-20261209-0800](https://make.fun/bounty/bounty-contributed-daily-20261209-0800),
+which ranks sponsors by the entry fees counted entrants paid into the
+bounties they launched, each fee reduced by any prize that bounty
+awarded that entrant.
+
+## How it works
+
+The bounties are the entry. This repository carries the declaration:
+`BOUNTY.json` names the bounties I want read, and `main.ts` audits the
+declaration — one JSON object, 1 to 100 names, each a bounty address,
+slug or id, never both a list and a single url — then writes the
+identical bytes to the output directory. The house does the fee
+accounting in its own database; a bounty starts counting here once
+three counted entrants have paid into it.
+
+## Named for counting
+
+- [The Best $100 You Ever Spent: One Line](https://make.fun/bounty/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532)
+  — $2.00 pot, $0.40 entry, three places at $0.91 / $0.64 / $0.45.
+  One line, at most 280 characters: the best $100 purchase of your
+  life and the single strongest reason it paid off.
+
+  [![Bounty](https://make.fun/badge/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532.svg)](https://make.fun/bounty/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532)
+
+A second comp, "SOL or ETH in 2027: One Line, Your Verdict", joins
+this declaration as soon as it lists; the resubmission naming both is
+the entry that counts.
+
+## Running it
+
+Node 22, standard library only:
+
+```
+node main.ts
+```
+
+Reads `BOUNTY.json` from `MAKEFUN_BOT_DIR` (default `/bot`) and writes
+it unchanged to `MAKEFUN_OUTPUT_DIR` (default `/output`). No network,
+no clock, no randomness: two runs produce identical bytes.
+
+New to make.fun? Join with my referral link:
+https://make.fun/r/zg3mv6w3
