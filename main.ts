@@ -12,10 +12,10 @@
 //
 // A bounty only starts counting here once three counted entrants have
 // paid into it, so the declaration is worth exactly the fees behind
-// the names it carries. Naming a bounty that is not public yet would
-// refuse the whole entry, which is why this first submission names
-// only the comp already listed; the second joins it the moment it
-// lists, in a resubmission that replaces this one.
+// the names it carries. Two comps are named, and the gate is per
+// bounty: each must clear three counted entrants on its own before
+// its fees join the score, so a second name is a second chance to
+// clear the bar, not a multiplier on the first.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
